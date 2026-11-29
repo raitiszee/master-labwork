@@ -1,0 +1,104 @@
+09/29/2026-08:18:58.476512  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:38320 -> 172.64.155.209:443
+09/29/2026-08:18:58.495839  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:38318 -> 172.64.155.209:443
+09/29/2026-08:21:06.827788  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:57282 -> 8.8.8.8:53
+09/29/2026-08:21:06.823975  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:52368 -> 8.8.8.8:53
+09/29/2026-08:21:06.830351  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:58952 -> 8.8.8.8:53
+09/29/2026-08:21:07.039644  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:48751 -> 8.8.8.8:53
+09/29/2026-08:21:07.368115  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40464 -> 172.64.150.28:443
+09/29/2026-08:21:07.387802  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40474 -> 172.64.150.28:443
+09/29/2026-08:21:07.400136  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40450 -> 172.64.150.28:443
+09/29/2026-08:21:17.979101  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:33313 -> 8.8.8.8:53
+09/29/2026-08:21:17.979757  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:35682 -> 8.8.8.8:53
+09/29/2026-08:21:17.977912  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:51092 -> 160.79.104.10:443
+09/29/2026-08:21:17.980345  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:57796 -> 8.8.8.8:53
+09/29/2026-08:21:21.710305  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:57617 -> 8.8.8.8:53
+09/29/2026-08:21:21.711492  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:58874 -> 8.8.8.8:53
+09/29/2026-08:21:21.713989  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:43945 -> 8.8.8.8:53
+09/29/2026-08:21:22.606111  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:58676 -> 34.54.194.141:443
+09/29/2026-11:48:08.290379  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:44066 -> 8.8.8.8:53
+09/29/2026-11:48:08.296686  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:44066 -> 8.8.8.8:53
+09/29/2026-11:48:08.389015  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:55592 -> 172.64.150.28:443
+09/29/2026-11:48:08.612476  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:59376 -> 172.64.155.209:443
+09/29/2026-11:57:14.828237  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:53916 -> 104.18.32.47:443
+09/29/2026-12:06:05.484942  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:50614 -> 104.18.32.47:443
+09/29/2026-12:09:23.207979  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:38936 -> 104.18.32.47:443
+09/29/2026-12:19:43.571718  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:34042 -> 104.18.32.47:443
+09/30/2026-06:36:29.499548  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:52736 -> 104.18.32.47:443
+09/30/2026-06:36:46.698041  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:51254 -> 104.18.32.47:443
+09/30/2026-06:37:44.249235  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40408 -> 104.18.32.47:443
+09/30/2026-06:37:55.265171  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:50018 -> 104.18.32.47:443
+09/30/2026-06:39:55.466444  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:34046 -> 172.64.155.209:443
+09/30/2026-06:40:02.084171  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:46866 -> 160.79.104.10:443
+09/30/2026-06:40:13.608283  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:39677 -> 1.1.1.1:53
+09/30/2026-06:40:13.609064  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:43576 -> 1.1.1.1:53
+09/30/2026-06:40:13.902750  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:49084 -> 160.79.104.10:443
+09/30/2026-06:40:13.903086  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:49078 -> 160.79.104.10:443
+09/30/2026-06:40:13.896875  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:49038 -> 160.79.104.10:443
+09/30/2026-06:40:13.902319  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:49076 -> 160.79.104.10:443
+09/30/2026-06:40:13.893122  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:49050 -> 160.79.104.10:443
+09/30/2026-06:40:13.894876  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:49062 -> 160.79.104.10:443
+09/30/2026-06:40:17.789126  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:45964 -> 1.1.1.1:53
+09/30/2026-06:40:17.788616  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:48612 -> 1.1.1.1:53
+09/30/2026-06:40:18.203217  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:55376 -> 34.54.194.141:443
+09/30/2026-06:46:09.483142  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:42312 -> 172.64.155.209:443
+09/30/2026-06:56:59.243976  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:57838 -> 160.79.104.10:443
+09/30/2026-06:57:00.635120  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:42726 -> 1.1.1.1:53
+09/30/2026-06:57:00.636110  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:44693 -> 1.1.1.1:53
+09/30/2026-06:57:01.195840  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:43358 -> 160.79.104.10:443
+09/30/2026-06:57:03.045610  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:43364 -> 160.79.104.10:443
+09/30/2026-06:57:03.256581  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:41226 -> 1.1.1.1:53
+09/30/2026-06:57:03.256037  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:57010 -> 1.1.1.1:53
+09/30/2026-06:57:03.649015  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:60990 -> 34.54.194.141:443
+09/30/2026-06:59:18.726715  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:50006 -> 160.79.104.10:443
+09/30/2026-06:59:18.853214  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:50012 -> 160.79.104.10:443
+09/30/2026-07:00:42.588969  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:52244 -> 160.79.104.10:443
+09/30/2026-07:00:42.838437  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:57962 -> 1.1.1.1:53
+09/30/2026-07:00:43.208996  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:52260 -> 160.79.104.10:443
+09/30/2026-07:00:43.209733  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:52258 -> 160.79.104.10:443
+09/30/2026-07:05:04.734184  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:60426 -> 160.79.104.10:443
+09/30/2026-07:06:15.890310  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:46496 -> 160.79.104.10:443
+09/30/2026-07:08:21.060086  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:45620 -> 160.79.104.10:443
+09/30/2026-07:17:38.897222  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40574 -> 160.79.104.10:443
+09/30/2026-07:23:38.680042  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:33070 -> 160.79.104.10:443
+09/30/2026-07:24:26.218559  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:39946 -> 160.79.104.10:443
+09/30/2026-07:24:48.575803  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:36738 -> 1.1.1.1:53
+09/30/2026-07:24:48.578330  [**] [1:1000012:1] GenAI-Detect: Anthropic DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:37669 -> 1.1.1.1:53
+09/30/2026-07:24:48.835930  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:38956 -> 160.79.104.10:443
+09/30/2026-07:24:48.834971  [**] [1:1000004:1] GenAI-Detect: Anthropic domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:38962 -> 160.79.104.10:443
+09/30/2026-12:28:29.835415  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:54956 -> 160.79.104.10:443
+09/30/2026-12:58:29.826140  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:34850 -> 160.79.104.10:443
+09/30/2026-13:28:29.992952  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:52878 -> 160.79.104.10:443
+09/30/2026-13:58:29.785608  [**] [1:1000003:1] GenAI-Detect: Anthropic/Claude SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:50746 -> 160.79.104.10:443
+11/21/2026-17:52:52.476601  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:44533 -> 192.168.1.254:53
+11/21/2026-17:52:52.481589  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:58163 -> 192.168.1.254:53
+11/21/2026-17:52:52.526926  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:48488 -> 172.64.155.209:443
+11/21/2026-17:57:11.088858  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:55085 -> 192.168.1.254:53
+11/21/2026-17:57:11.089210  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:37528 -> 192.168.1.254:53
+11/21/2026-17:57:11.129140  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:55746 -> 104.18.32.47:443
+11/21/2026-18:40:13.615864  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:46910 -> 192.168.1.254:53
+11/21/2026-18:40:13.615289  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:47719 -> 192.168.1.254:53
+11/21/2026-18:40:13.616357  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:58112 -> 192.168.1.254:53
+11/21/2026-18:40:13.673238  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:51532 -> 104.18.32.47:443
+11/21/2026-18:40:13.684207  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:51540 -> 104.18.32.47:443
+11/21/2026-18:40:14.107481  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:51546 -> 104.18.32.47:443
+11/21/2026-18:42:33.693474  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:46914 -> 192.168.1.254:53
+11/21/2026-18:44:33.695895  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:43259 -> 192.168.1.254:53
+11/21/2026-18:44:33.698309  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:44497 -> 192.168.1.254:53
+11/21/2026-18:46:33.698176  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:41296 -> 192.168.1.254:53
+11/21/2026-18:48:33.703300  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:36004 -> 192.168.1.254:53
+11/21/2026-18:48:33.702802  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:33137 -> 192.168.1.254:53
+11/21/2026-18:56:19.387837  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:38456 -> 192.168.1.254:53
+11/21/2026-18:56:19.387539  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:53068 -> 192.168.1.254:53
+11/21/2026-18:56:19.388235  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:60983 -> 192.168.1.254:53
+11/21/2026-18:56:19.598531  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:43360 -> 104.18.32.47:443
+11/21/2026-19:12:35.449975  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:41046 -> 172.64.150.28:443
+11/21/2026-19:12:53.437908  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:54298 -> 172.64.155.209:443
+11/21/2026-19:17:09.990891  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:36073 -> 192.168.1.254:53
+11/21/2026-19:17:09.991252  [**] [1:1000014:1] GenAI-Detect: ChatGPT DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:36805 -> 192.168.1.254:53
+11/21/2026-19:17:10.049686  [**] [1:1000002:1] GenAI-Detect: ChatGPT domain SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:48266 -> 104.18.32.47:443
+11/21/2026-19:20:19.284537  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:35686 -> 192.168.1.254:53
+11/21/2026-19:20:19.283645  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:33624 -> 192.168.1.254:53
+11/21/2026-19:20:19.338755  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:35590 -> 172.66.0.243:443
+11/21/2026-19:22:08.618813  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:42727 -> 192.168.1.254:53
+11/21/2026-19:22:08.619101  [**] [1:1000011:1] GenAI-Detect: OpenAI DNS query [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.2.15:49954 -> 192.168.1.254:53
+11/21/2026-19:22:08.661437  [**] [1:1000001:1] GenAI-Detect: ChatGPT/OpenAI SNI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:58284 -> 162.159.140.245:443

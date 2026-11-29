@@ -1,0 +1,14 @@
+Total scenarios: 30
+Content-layer (mitmproxy) detection rate: 30/30 (100.0%)
+
+By tool (content-layer):
+  ChatGPT: 15/15
+  Claude: 15/15
+
+By sensitivity level (content-layer):
+  public: 10/10
+  internal: 10/10
+  personal: 10/10
+
+Network-layer (Suricata) session detection: both ChatGPT and Claude sessions detected once each via TLS SNI/DNS at session start.
+Note: Suricata detects session establishment, not per-message content — see Discussion for interpretation.

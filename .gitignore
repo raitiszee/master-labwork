@@ -1,0 +1,19 @@
+# mitmproxy certificates and keys (regenerated on first start)
+certs/*
+!certs/.gitkeep
+*.pem
+*.p12
+*.key
+*.cer
+
+# captured traffic
+*.flow
+*.mitm
+*.pcap
+*.pcapng
+
+# leftovers
+__pycache__/
+*.pyc
+*.bak
+logs/suricata/stats.log

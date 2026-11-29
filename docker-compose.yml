@@ -1,0 +1,33 @@
+services:
+  suricata:
+    image: jasonish/suricata:latest@sha256:46eb25a3577657665185ba7d2ef2c2c92415881b90123397c5dd63ea40a9e759
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_NICE
+    volumes:
+      - ./logs/suricata:/var/log/suricata
+      - ./rules:/etc/suricata/rules
+    command: -i enp0s3 -S /etc/suricata/rules/genai.rules
+
+  zeek:
+    image: zeek/zeek:latest@sha256:70733f4e540ba1608e37e00c6a93d009f79734262c9ec2ba09d90aa9abc16de5
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./logs/zeek:/logs
+    working_dir: /logs
+    command: ["zeek", "-i", "enp0s3", "local"]
+
+  mitmproxy:
+    image: mitmproxy/mitmproxy:latest@sha256:00b77b5d8804c8ad18cb6caefbf9d5849e895e8986c5ce011f4ae30f4385962f
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./addons:/home/mitmproxy/addons
+      - ./logs/mitm:/home/mitmproxy/logs
+      - ./certs:/home/mitmproxy/.mitmproxy
+    command: mitmdump -s /home/mitmproxy/addons/canary_detector.py

@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	known_services
+#open	2026-11-21-17-52-39
+#fields	ts	host	port_num	port_proto	service
+#types	time	addr	port	enum	set[string]
+1795283559.639298	192.168.1.254	53	udp	DNS
+1795289078.795369	192.168.1.254	53	tcp	DNS
+1795370254.402177	192.168.1.254	53	udp	DNS
+1795468067.115214	192.168.1.254	53	udp	DNS
+1795589444.731111	192.168.1.254	53	udp	DNS
+1795721846.249690	192.168.1.254	53	udp	DNS
